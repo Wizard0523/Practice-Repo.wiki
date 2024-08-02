@@ -14,7 +14,28 @@ https://nodejs.org/en/learn/getting-started/introduction-to-nodejs
 
 ## Tools:
 * Node.JS -- JS runtime environment
-* Express -- an API **framework** for Node. What is a framework?
+* Express -- an API **framework** for Node. What is a framework? Express builds on the HTTP module; in other words, it abstracts the http module for ease of use.
 * Postgres -- a **database** (DB)
 * Prisma -- object oriented approach to interacting with DB
-* Render -- used for **hosting**
+* Render -- used for **hosting**?
+
+# Creating an HTTP Server
+What does require() do? <br>
+How is it different than import? <br>
+
+![image](https://github.com/user-attachments/assets/9fa2cf7c-a9eb-426b-b491-9848ce5f3e46) <br>
+
+so, require and import are different ways to do the same thing, with a couple differences: <br>
+* They have different syntax
+* Require imports the entire module, whereas import allows you to import select functions.
+* 
+
+### http.createServer()
+https://www.w3schools.com/nodejs/met_http_createserver.asp <br>
+
+this method creates a server object, which listens to ports and responds to requests. A function can be specified to run when a request is received.
+
+Basic Node Server: <br>
+![image](https://github.com/user-attachments/assets/796fa6ad-7c59-4e4c-8bed-f8734546ac86)
+
+
