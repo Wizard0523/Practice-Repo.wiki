@@ -1,5 +1,5 @@
 # Intro
-### What is Node.JS?
+## What is Node.JS?
 
 It is a **runtime environment** for JavaScript. A runtime environment is the hardware and software that allows code to be executed. In other words, Node allows java script code to execute. Java Scripts' most common environment is in the browser. 
 
