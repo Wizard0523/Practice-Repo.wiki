@@ -17,7 +17,7 @@ https://nodejs.org/en/learn/getting-started/introduction-to-nodejs
 * Express -- an API **framework** for Node. What is a framework? Express builds on the HTTP module; in other words, it abstracts the http module for ease of use.
 * Postgres -- a **database** (DB)
 * Prisma -- object oriented approach to interacting with DB
-* Render -- used for **hosting**?
+* Render -- used for **hosting**? What is hosting?
 
 # Creating an HTTP Server
 What does require() do? <br>
@@ -35,7 +35,14 @@ https://www.w3schools.com/nodejs/met_http_createserver.asp <br>
 
 this method creates a server object, which listens to ports and responds to requests. A function can be specified to run when a request is received.
 
-Basic Node Server: <br>
+### Basic Node Server: <br>
 ![image](https://github.com/user-attachments/assets/796fa6ad-7c59-4e4c-8bed-f8734546ac86)
 
 
+When I try to add my changes I get this warning: <br>
+![image](https://github.com/user-attachments/assets/891623e3-fc2d-40c6-86a5-b5756033df82) <br>
+
+What is LF and CRLF?
+
+# Requests and Responses
+https://frontendmasters.com/courses/api-design-nodejs-v4/requests-responses/
