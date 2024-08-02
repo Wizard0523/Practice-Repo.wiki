@@ -37,6 +37,9 @@ this method creates a server object, which listens to ports and responds to requ
 
 ## Basic Node Server: <br>
 ![image](https://github.com/user-attachments/assets/796fa6ad-7c59-4e4c-8bed-f8734546ac86)
+1. the http module is required (imported)
+2. server object is created using http.createServer() method.
+3. server.listen() method is called to have the server start listening to a port for requests.
 
 
 When I try to add my changes I get this warning: <br>
