@@ -14,6 +14,7 @@ https://nodejs.org/en/learn/getting-started/introduction-to-nodejs
 
 ## Tools:
 * Node.JS -- JS runtime environment
-* Express -- an API framework for Node. What is a framework?
-* Postgres -- a database (DB)
+* Express -- an API **framework** for Node. What is a framework?
+* Postgres -- a **database** (DB)
 * Prisma -- object oriented approach to interacting with DB
+* Render -- used for **hosting**
