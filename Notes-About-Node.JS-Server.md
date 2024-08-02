@@ -30,12 +30,12 @@ so, require and import are different ways to do the same thing, with a couple di
 * Require imports the entire module, whereas import allows you to import select functions.
 * 
 
-### http.createServer()
+## http.createServer()
 https://www.w3schools.com/nodejs/met_http_createserver.asp <br>
 
 this method creates a server object, which listens to ports and responds to requests. A function can be specified to run when a request is received.
 
-### Basic Node Server: <br>
+## Basic Node Server: <br>
 ![image](https://github.com/user-attachments/assets/796fa6ad-7c59-4e4c-8bed-f8734546ac86)
 
 
