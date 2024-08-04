@@ -58,6 +58,9 @@ A. An event occurs when a user interacts with the webpage html. For example, a u
 
 res is an object that holds information about in response to the request. The res object is tied to the specific req instance that triggered the event. 
 
+Does the order of these arguments matter? <br>
+Yes, they are positional arguments. I.e. you can name them anything as long as they are in the order of request, response.
+
 ## HTTP requests
 https://arjunaravind.in/blog/how-does-http-work/
 
