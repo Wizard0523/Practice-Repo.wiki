@@ -20,16 +20,6 @@ https://nodejs.org/en/learn/getting-started/introduction-to-nodejs
 * Render -- used for **hosting**? What is hosting?
 
 # Creating an HTTP Server
-What does require() do? <br>
-How is it different than import? <br>
-
-![image](https://github.com/user-attachments/assets/9fa2cf7c-a9eb-426b-b491-9848ce5f3e46) <br>
-
-so, require and import are different ways to do the same thing, with a couple differences: <br>
-* They have different syntax
-* Require imports the entire module, whereas import allows you to import select functions.
-* 
-
 ## http.createServer()
 https://www.w3schools.com/nodejs/met_http_createserver.asp <br>
 
@@ -41,6 +31,15 @@ this method creates a server object, which listens to ports and responds to requ
 2. server object is created using http.createServer() method.
 3. server.listen() method is called to have the server start listening to a port for requests.
 
+What does require() do? <br>
+How is it different than import? <br>
+
+![image](https://github.com/user-attachments/assets/9fa2cf7c-a9eb-426b-b491-9848ce5f3e46) <br>
+
+so, require and import are different ways to do the same thing, with a couple differences: <br>
+* They have different syntax
+* Require imports the entire module, whereas import allows you to import select functions.
+* 
 
 When I try to add my changes I get this warning: <br>
 ![image](https://github.com/user-attachments/assets/891623e3-fc2d-40c6-86a5-b5756033df82) <br>
@@ -50,3 +49,44 @@ What is LF and CRLF?
 # Requests and Responses
 https://frontendmasters.com/courses/api-design-nodejs-v4/requests-responses/
 
+## req and res
+
+req is an object that holds information about the request that triggered the event.
+
+Q. What is an event? <br>
+A. An event occurs when a user interacts with the webpage html. For example, a user clicks a button, or inputs in a form. There are also other types of events beside html events.
+
+res is an object that holds information about in response to the request. The res object is tied to the specific req instance that triggered the event. 
+
+## HTTP requests
+https://arjunaravind.in/blog/how-does-http-work/
+
+HTTP is a protocol for transporting data. It happens in the application layer.
+
+![image](https://github.com/user-attachments/assets/1fadf306-55b7-41a4-a721-7b25d773750c)
+
+# Anatomy of an API
+### Server
+A server is a computer that stores and serves files when requested by a client. To reach the server, a client must know the servers IP address. Clients can request a server's IP address by contacting a DNS server, which is basically a map: URL --> IP address. When the client receives the IP address, it can request files from the server.
+
+### IP
+Each machine has a unique IP address. Each machine can have many ports.
+
+### Port
+A server operates through a port. For the most part, there can only be one server, on a machine, per port. A request comes in through the port, the server operates on the request, and sends a response back out through the port, like a ship loading and unloading supplies at the dock.
+
+The combination of IP and port is the address to the server. Example address: 192.14.126.37:5000, where 5000 is the port.
+
+### Route
+A route is a combination of an HTTP method and a URL path.
+
+Example: GET /api/user/john
+
+The API has functions that respond to different routes. 
+
+Q. When is a POST method used? <br>
+A. example: a user inputs their name into a form, and presses submit. A POST method could be used to send the input to the server.
+
+A route handler responds to routes and performs some function.
+
+# Creating An Express Server
