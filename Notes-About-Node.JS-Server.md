@@ -93,3 +93,7 @@ A. example: a user inputs their name into a form, and presses submit. A POST met
 A route handler responds to routes and performs some function.
 
 # Creating An Express Server
+![image](https://github.com/user-attachments/assets/9e0ded1a-a97e-4ce6-acb4-b568d7436439)
+
+![image](https://github.com/user-attachments/assets/28e37f27-4895-4faa-9800-fc6bf367ca90)
+
