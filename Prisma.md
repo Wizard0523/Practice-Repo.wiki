@@ -34,3 +34,23 @@ Lets break it down:
 * model User {} -- A model is like the blueprint for a table in the DB. The table is named User, and has fields for id, createdAt, username and password.
 * id String @id @default(uuid()) -- id is the name of the field, String is the type, @id is an attribute: https://www.prisma.io/docs/orm/prisma-schema/data-model/models#defining-attributes and it is like a key to the table?, @default(uuid()) sets the default value, and uuid() generates a random string. 
 
+# Relationships
+https://www.prisma.io/docs/orm/prisma-schema/data-model/relations
+
+@relation()
+
+# Migrations
+https://frontendmasters.com/courses/api-design-nodejs-v4/migrations/
+
+
+
+I'm getting this error: <br>
+![image](https://github.com/user-attachments/assets/262d86c6-b9b7-4559-8222-b284de2d8b6e)
+
+it looks like the migration was successful, but the Prisma client didn't get generated.
+
+![image](https://github.com/user-attachments/assets/85c445fc-d520-4a3c-a203-93f64f5e5b3f) <br>
+After trying these commands, I'm back to the same error.
+
+
+
