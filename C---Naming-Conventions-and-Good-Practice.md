@@ -9,7 +9,7 @@ the list below is not exhaustive:
 # Classes
 * name should be a noun. Example class name: Bird
 * the first letter in a class name MUST(?) be uppercase -- will a C++ program have errors if it is not?
-* use uppercase letter to divide words. Example: HumanRogue
+* use uppercase letter to divide words. Example: HumanWizard
 * no_underscores
 
 # Functions
