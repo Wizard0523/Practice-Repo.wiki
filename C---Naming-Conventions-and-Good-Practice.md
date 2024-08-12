@@ -8,10 +8,9 @@ the list below is highlighted bullet points, and does not cover all of the conve
 
 # Classes
 * should be a noun
-* Use camelCase
-* The first letter in a class name must? be uppercase
+* The first letter in a class name MUST(?) be uppercase -- will a C++ program have errors if it is not?
+* Use uppercase letter to divide words (camelCase)
 * no_underscores
-* 
 
 # Functions
-* should begin with a verb
+* should begin with a verb. Example function name: getName()
