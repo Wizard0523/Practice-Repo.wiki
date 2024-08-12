@@ -1,6 +1,6 @@
 https://www.geeksforgeeks.org/naming-convention-in-c/
 
-the list below is highlighted bullet points, and does not cover all of the conventions:
+the list below is not exhaustive:
 
 # Variables
 * first letter should be in the alphabet
