@@ -12,5 +12,10 @@ I am getting this error: <br>
 https://codechronicle.medium.com/how-to-resolve-error-event-handlers-cannot-be-passed-to-client-component-props-in-next-js-6af00d882fa0 <br>
 
 this can occur when you pass event handler as props to a component that is rendered on the client side <br>
-What are props?
+What are props? <br>
+Props is short for properties <br>
+a button tag can have the property className. For example: <button className= "sampleButton"></button> <br>
+
+
+
 
